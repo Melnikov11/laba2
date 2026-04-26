@@ -1,0 +1,14 @@
+C:\Users\Bahti\Desktop\laba22\bin\Debug\net10.0\laba22.exe
+C:\Users\Bahti\Desktop\laba22\bin\Debug\net10.0\laba22.deps.json
+C:\Users\Bahti\Desktop\laba22\bin\Debug\net10.0\laba22.runtimeconfig.json
+C:\Users\Bahti\Desktop\laba22\bin\Debug\net10.0\laba22.dll
+C:\Users\Bahti\Desktop\laba22\bin\Debug\net10.0\laba22.pdb
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.AssemblyInfoInputs.cache
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.AssemblyInfo.cs
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.csproj.CoreCompileInputs.cache
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.dll
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\refint\laba22.dll
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.pdb
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\laba22.genruntimeconfig.cache
+C:\Users\Bahti\Desktop\laba22\obj\Debug\net10.0\ref\laba22.dll
